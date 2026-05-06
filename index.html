@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>פוצץ את הבלונים! 🎈</title>
+  <link rel="stylesheet" href="DODI.CSS">
+</head>
+<body>
+  <div class="game-container">
+    <header class="game-header">
+      <h1>🎈 פוצץ את הבלונים!</h1>
+      <div class="score-board">
+        <div class="score-box">
+          <span class="score-label">ניקוד</span>
+          <span id="score" class="score-value">0</span>
+        </div>
+        <div class="score-box">
+          <span class="score-label">זמן</span>
+          <span id="timer" class="score-value timer-value">60</span>
+        </div>
+        <div class="score-box">
+          <span class="score-label">רמה</span>
+          <span id="level" class="score-value">1</span>
+        </div>
+        <div class="score-box">
+          <span class="score-label">חיים</span>
+          <span id="lives" class="score-value lives-value">3</span>
+        </div>
+        <div id="combo" class="combo-display">x1</div>
+      </div>
+    </header>
+    
+    <div id="game-board" class="game-board">
+      <div id="balloons-container"></div>
+      <div id="particles-container"></div>
+      <div id="missed-zone" class="missed-zone"></div>
+    </div>
+    
+    <div id="start-screen" class="screen start-screen">
+      <div class="screen-content">
+        <div class="balloon-decoration">🎈</div>
+        <h2>ברוך הבא!</h2>
+        <p class="instructions">לחץ על הבלונים כדי לפוצץ אותם</p>
+        <p class="instructions">אל תתן להם ליפול למטה!</p>
+        <div class="features">
+          <span>⭐ ניקוד</span>
+          <span>⏱️ זמן</span>
+          <span>🔥 רמות</span>
+        </div>
+        <button id="start-btn" class="game-btn">🚀 התחל משחק</button>
+      </div>
+    </div>
+    
+    <div id="game-over-screen" class="screen game-over-screen hidden">
+      <div class="screen-content">
+        <div class="end-icon">💥</div>
+        <h2>המשחק נגמר!</h2>
+        <div class="final-score-container">
+          <p>הניקוד שלך:</p>
+          <div id="final-score" class="final-score">0</div>
+          <p class="high-score">שיא: <span id="high-score">0</span></p>
+        </div>
+        <p id="score-message" class="score-message"></p>
+        <button id="restart-btn" class="game-btn">🎮 שחק שוב</button>
+      </div>
+    </div>
+  </div>
+  
+  <script src="ROF.JS"></script>
+</body>
+</html>
